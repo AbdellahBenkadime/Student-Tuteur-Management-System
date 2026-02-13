@@ -24,8 +24,8 @@ The system allows administrative users to link multiple students to a single tut
 
 ### 💾 File Persistence
 The application automatically saves session data into local storage:
-* `etudiant_data.txt`: Detailed log of all students.
-* `parent_data.txt`: Unique list of tuteurs.
+* `etudiant_data.txt`: 
+* `parent_data.txt`: 
 
   
 
@@ -33,7 +33,6 @@ The application automatically saves session data into local storage:
 
 ## 💻 Code
 
-The project relies on two primary data structures. Here is how they are defined in the code:
 
 ```c
 #include <stdio.h>
