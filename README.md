@@ -2,8 +2,7 @@
 > *Système de Gestion Étudiants et Tuteurs*
 
 ![Language](https://img.shields.io/badge/Language-C-blue.svg)
-![Standard](https://img.shields.io/badge/Std-C99-green.svg)
-![Status](https://img.shields.io/badge/Status-Active-success.svg)
+
 
 ## 📖 Overview
 This project is a robust **Console-based Application** written in C designed to manage the relationship between students and their tuteurs. It features dynamic memory allocation, file persistence, and automatic ID generation.
